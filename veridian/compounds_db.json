@@ -1,0 +1,137 @@
+{
+  "Basale": [
+    {"compound_name": "Betaine", "smiles": "C[N+](C)(C)CC(=O)[O-]"},
+    {"compound_name": "Caffeic Acid", "smiles": "C1=CC(=C(C=C1O)O)C=CC(=O)O"},
+    {"compound_name": "Kaempferol", "smiles": "C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=CC(=C3O2)O)O)O)O)O"},
+    {"compound_name": "Alkaloid-BS1", "smiles": "CC(C)(O)C1=CC=CC=C1"},
+    {"compound_name": "Ascorbic Acid", "smiles": "C(C(C1C(C(C(C(O1)O)O)O)O)O)=O"},
+    {"compound_name": "Rutin", "smiles": "C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=CC(=C3O2)O)O)O)O)O[C@H]4[C@H]([C@H]([C@H](O4)CO)O)O"},
+    {"compound_name": "Betacyanin", "smiles": "C34=C(C=C(C(=C3C=CC(=O)N4)O)O)C1=CC(=C(C(=C1)O)C(=O)N)C2=CC=CC=C2"},
+    {"compound_name": "Lupeol", "smiles": "CC1(C2CCC3(C(C2(CCC1O)C)CCC4C3(CCC(C4(C)C)=C)C)C)C"},
+    {"compound_name": "Spinacetin", "smiles": "C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=CC(=C3O2)O)OC)O)O)O"}
+  ],
+  "Mint": [
+    {"compound_name": "Menthol", "smiles": "CC(C)C1CCC(C)CC1O"},
+    {"compound_name": "Menthone", "smiles": "CC(=O)C1CCC(C)CC1"},
+    {"compound_name": "Rosmarinic Acid", "smiles": "C1=CC(=C(C=C1CC(=O)O)O)OCC2=CC=C(C=C2)O"},
+    {"compound_name": "Pulegone", "smiles": "CC1=CC(=O)CCC1(C)C"},
+    {"compound_name": "Limonene", "smiles": "CC1=CCC(CC1)C=C"},
+    {"compound_name": "Carvone", "smiles": "CC1=CC(=O)CCC1=C"},
+    {"compound_name": "Linalool", "smiles": "CC(C)=CCCO"},
+    {"compound_name": "Apigenin", "smiles": "C1=CC(=CC=C1C2=CC(=O)C3=C(C=C(C=C3O2)O)O)O"},
+    {"compound_name": "Eugenol", "smiles": "CC1=CC(=C(C=C1)O)OCC=C"}
+  ],
+  "Amaranth": [
+    {"compound_name": "Rutin", "smiles": "C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=CC(=C3O2)O)O)O)O)O[C@@H]4[C@H]([C@@H]([C@H](O[C@@H]4CO)O)O)O[C@@H]5[C@H]([C@@H]([C@H](O5)CO)O)O"},
+    {"compound_name": "Amaricine", "smiles": "CC1(C2CCC3(C(C2(C1)C(=O)OC)C(=O)CO)C)C=CC=C3"},
+    {"compound_name": "Betacyanin", "smiles": "CC1=CC(=O)C2=C(C=C(C=C2[N+](=C1C(=O)O)C)O)C[C@@H](C(=O)O)NC(=O)C[C@@H](C(=O)O)N"},
+    {"compound_name": "SimAmaranthin-A", "smiles": "COC1C(C(C(C(O1)OC2C(C(C(C(O2)CO)O)O)O)O)O)OC(=O)C3=CC(=C(C=C3)O)C(=O)O"},
+    {"compound_name": "Quercetin", "smiles": "C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=CC(=C3O2)O)O)O)O)O"},
+    {"compound_name": "Isoxanthohumol", "smiles": "CC1=C(C(=O)C2=C(C=C(C=C2O1)O)OC)C3=CC=CC=C3"},
+    {"compound_name": "Spinacetin", "smiles": "C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=CC(=C3O2)OC)O)O)O)O"},
+    {"compound_name": "Caffeic Acid", "smiles": "C1=CC(=C(C=C1O)O)C=CC(=O)O"},
+    {"compound_name": "Ferulic Acid", "smiles": "COC1=CC=C(C=C1C=CC(=O)O)O"}
+  ],
+  "Drumstick": [
+    {"compound_name": "Quercetin", "smiles": "C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=CC(=C3O2)O)O)O)O)O"},
+    {"compound_name": "Kaempferitrin", "smiles": "C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=CC(=C3O2)O)O)O)O)[C@@H]4O[C@H](CO)[C@@H](O)[C@H](O[C@@H]5[C@H](O)[C@H](CO)O[C@H](C5)O)O[C@H](C4)O"},
+    {"compound_name": "Moringine", "smiles": "CC(C1=CC=CC=C1O)NC(=O)CO"},
+    {"compound_name": "Niaziminin", "smiles": "CC(COC(=O)CC1=CC=C(C=C1)OC)SC(=O)NC(C)CO"},
+    {"compound_name": "Chlorogenic Acid", "smiles": "C1=CC(=C(C=C1COC(=O)C=CC2=CC(=C(C=C2)O)O)O)O"},
+    {"compound_name": "Ferulic Acid", "smiles": "COC1=CC=C(C=C1C=CC(=O)O)O"},
+    {"compound_name": "Vanillin", "smiles": "COC1=CC=C(C=C1)C=O"},
+    {"compound_name": "Gallic Acid", "smiles": "C1=C(C=C(C(=C1O)O)O)C(=O)O"}
+  ],
+  "Jasmine": [
+    {"compound_name": "Jasmonic Acid", "smiles": "CC1=CC(=O)CC[C@H]1CCC(=O)O"},
+    {"compound_name": "Benzyl Acetate", "smiles": "CC(=O)OCC1=CC=CC=C1"},
+    {"compound_name": "Linalool", "smiles": "CC(C)=CCC=C(C)CO"},
+    {"compound_name": "SimJasmone-A", "smiles": "CC1=CC(=C(C=C1C(C)C)O)OC"},
+    {"compound_name": "Geraniol", "smiles": "C/C=C(/CCC=C(C)CO)C"},
+    {"compound_name": "Methyl Jasmonate", "smiles": "CC(=O)OCC1CCC(CC1)C(=O)C"},
+    {"compound_name": "Indole", "smiles": "C1=CC=C2C(=C1)C=CN2"},
+    {"compound_name": "Farnesol", "smiles": "CC(=CCCC(=CCCC(=CCO)C)C)C"},
+    {"compound_name": "Nerolidol", "smiles": "CC(=CCCC(=CCO)C)C"}
+  ],
+  "Pomegranate": [
+    {"compound_name": "Ellagic Acid", "smiles": "C1=C2C(=CC(=O)C3=C(C(=O)OC3=C1)O)OC4=C(C=CC(=C4)O)O"},
+    {"compound_name": "Punicalagin", "smiles": "C1C(C(C(C(O1)OC(=O)C2=C(C(=O)OC3=C2C=CC(=C3)O)O)O)O)OC(=O)C4=C(C(=O)OC5=C4C=CC(=C5)O)O"},
+    {"compound_name": "Gallic Acid", "smiles": "OC(=O)C1=CC(=C(C=C1O)O)O"},
+    {"compound_name": "Urolithin A", "smiles": "C1=CC2=C(C(=O)C3=CC=CC=C3O2)C=C1O"},
+    {"compound_name": "Punicic Acid", "smiles": "CCCCCCC/C=C\\C=C/C=C\\CCCC(=O)O"},
+    {"compound_name": "Delphinidin", "smiles": "C1=CC(=C(C(=C1O)O)O)C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O"},
+    {"compound_name": "Cyanidin", "smiles": "C1=CC(=C(C(=C1O)O)O)C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O"},
+    {"compound_name": "Pelargonidin", "smiles": "C1=CC(=C(C(=C1O)O)O)C2=C(C(=O)C3=C(C=C(C=C3O2)O)H)O"},
+    {"compound_name": "Catechin", "smiles": "C1C(C(OC2=CC(=C(C=C2)O)O)C3=CC(=C(C=C13)O)O)O"}
+  ],
+  "Guava": [
+    {"compound_name": "Quercetin", "smiles": "C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=CC(=C3O2)O)O)O)O)O"},
+    {"compound_name": "Lycopene", "smiles": "CC(=CCCC(=CCCCC(=CCCCC(=CCCCC(=CC=C(C)C)C)C)C)C)C"},
+    {"compound_name": "Tannic Acid", "smiles": "C1=CC(=C(C=C1C(=O)OC2C(C(C(C(O2)OC(=O)C3=CC(=C(C=C3)O)O)O)OC(=O)C4=CC(=C(C=C4)O)O)OC(=O)C5=CC(=C(C=C5)O)O)O)OC(=O)C6=CC(=C(C=C6)O)O"},
+    {"compound_name": "SimGuavin", "smiles": "COC1=C(C=CC(=C1O)C(=O)OC)C2=C(C(=C(C(=C2)O)O)O)C"},
+    {"compound_name": "Gallic Acid", "smiles": "C1=C(C=C(C(=C1O)O)O)C(=O)O"},
+    {"compound_name": "Catechin", "smiles": "C1C(C(OC2=CC(=C(C=C2)O)O)C3=CC(=C(C=C13)O)O)O"},
+    {"compound_name": "Ellagic Acid", "smiles": "C1=C2C(=CC3=C(C1=O)C(=O)C=C(C3O2)O)O"},
+    {"compound_name": "Myricetin", "smiles": "C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O)O"}
+  ],
+  "Oleander": [
+    {"compound_name": "Oleandrin", "smiles": "CC1(C2CCC3(C(C2(CCC1O)C4C=CC(=O)C=C4C3)OC5C(C(C(C(O5)CO)O)O)O)OC)CO"},
+    {"compound_name": "Neriifolin", "smiles": "CC1(C2CCC3(C(C2(CCC1O)C4C=CC(=O)C=C4C3)OC5C(C(C(C(O5)CO)O)O)O)CO"},
+    {"compound_name": "Digitoxigenin", "smiles": "CC1(C2CCC3(C(C2(CCC1O)C=CC4=CC=CO4C3)O)C)CO"},
+    {"compound_name": "SimOleacin", "smiles": "CC1(C2CCC3(C(C2(CCC1O)C4C=CC(=O)C=C4C3)OC5C(C(C(C(O5)CO)O)O)OC(=O)C=C)O)CO"}
+  ],
+  "Peepal": [
+    {"compound_name": "Ficusin", "smiles": "C1=CC(=C(C=C1C2=COC3=C2C=CC(=C3)O)O)O"},
+    {"compound_name": "Bergapten", "smiles": "COC1=CC2=C(C=C1)OC=CO2"},
+    {"compound_name": "Psoralen", "smiles": "C1=CC2=C(C=C1)C=COC2=O"},
+    {"compound_name": "Furocoumarin-P", "smiles": "COC1=CC2=C(C=C1)OC(=O)C=C2"},
+    {"compound_name": "Lupeol", "smiles": "CC(=CCCC(C)(C1CCC2C1(CCC3C2CCC4(C3CC=C5C4(CCC(C5)C)C)C)C)C)C"}
+  ],
+  "Karanda": [
+    {"compound_name": "Lupeol", "smiles": "CC(=CCCC(C)(C1CCC2C1(CCC3C2CCC4(C3CC=C5C4(CCC(C5)(C)O)C)C)C)C)C"},
+    {"compound_name": "SimKarandic Acid", "smiles": "COC1=CC=C(C=C1C2=CC(=O)CCC2=O)O"},
+    {"compound_name": "Carissol", "smiles": "CC1CCC(C(C1)O)C=C"},
+    {"compound_name": "Oleanolic Acid", "smiles": "CC(=CCCC(C)(C1CCC2C1(CCC3C2CCC4(C3CC=C5C4(CCC(C5)C(=O)O)C)C)C)C)C"},
+    {"compound_name": "Betulinic Acid", "smiles": "CC(=CCCC(C)(C1CCC2C1(CCC3C2CCC4(C3CC=C5C4(CCC(C5)C(=O)O)C)C)C)C)C"},
+    {"compound_name": "Carissone", "smiles": "C1CCC2(C(C1CCC3C2CCC4(C3CC=C5C4(CCC(C5)=O)C)C)C)C"}
+  ],
+  "Tulsi": [
+    {"compound_name": "Eugenol", "smiles": "C1=CC(=C(C=C1OC)O)CC=C"},
+    {"compound_name": "Ursolic Acid", "smiles": "CC(=CCCC(C)(C1CCC2C1(CCC3C2CCC4(C3CC=C5C4(CCC(C5)C(=O)O)C)C)C)C)C"},
+    {"compound_name": "Apigenin", "smiles": "C1=CC(=CC=C1C2=CC(=O)C3=C(C=C(C=C3O2)O)O)O"},
+    {"compound_name": "Luteolin", "smiles": "C1=CC(=CC=C1C2=CC(=O)C3=C(C=C(C=C3O2)O)O)O"},
+    {"compound_name": "Rosmarinic Acid", "smiles": "C1=CC(=C(C=C1CC(=O)O)O)OCC2=CC=C(C=C2)O"},
+    {"compound_name": "Cirsimaritin", "smiles": "C1=CC(=C(C=C1C2=CC(=O)C3=C(C=C(C=C3O2)OC)O)O)OC"}
+  ],
+  "Neem": [
+    {"compound_name": "Azadirachtin", "smiles": "CC1C2C(C(C(C(O2)OC3C(C(C(C(O3)COC(=O)C4=CC=CC=C4)OC5(C(C(C(C(O5)C(=O)OC)C)C)C)C)O)O)O)OC1(C)C)O"},
+    {"compound_name": "Nimbin", "smiles": "CC1OC2(C(C1OC3C(C(C(C(O3)CO)OC(=O)C=C4C=CC(=O)C=C4)O)O)C5(C(CCC6(C5CCC7C6(CC(=O)OC7)C)C)C)C)O"},
+    {"compound_name": "Salannin", "smiles": "CC1OC2(C(C1OC3C(C(C(C(O3)CO)OC(=O)C=C4C=CC(=O)C=C4)O)O)C5(C(CCC6(C5CCC7C6(CC(=O)OC7)C)C)C)C)O"},
+    {"compound_name": "Gedunin", "smiles": "CC1(C2CCC3(C(C2(CCC1OC4=C3C=CC(=O)C4=O)C)C(=O)OC)C)C"},
+    {"compound_name": "Nimbidin", "smiles": "CC1=CC(=O)C=CC1=CC=C(C=C1)OCC2=CC(=C(C=C2)O)C=O"},
+    {"compound_name": "Azadirone", "smiles": "CC1(C2CCC3(C(C2(CC1OC4=C3C=CC(=O)C4=O)C)C(=O)OC)C)C"},
+    {"compound_name": "Mahmoodin", "smiles": "CC1=C(C2=C(C=CC(=C2)OC1=O)O)C3=CC=CC=C3"},
+    {"compound_name": "Quercetin", "smiles": "C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=CC(=C3O2)O)O)O)O)O"},
+    {"compound_name": "Gallic Acid", "smiles": "C1=C(C=C(C(=C1O)O)O)C(=O)O"},
+    {"compound_name": "Catechin", "smiles": "C1C(C(OC2=CC(=C(C=C2)O)O)C3=CC(=C(C=C13)O)O)O"},
+    {"compound_name": "Margolone", "smiles": "CC1=C(C=CC2=C1C(=O)OC(=C2)C3=CC=CC=C3)O"},
+    {"compound_name": "Margolonone", "smiles": "CC1=C(C=CC2=C1C(=O)OC(=C2)C3=CC=CC=C3)C=O"},
+    {"compound_name": "Isomeldenin", "smiles": "CC1=C(C2=C(C=CC(=C2O1)OC)OC)C3=CC=CC=C3"}
+  ],
+  "Lemon": [
+    {"compound_name": "Limonene", "smiles": "CC1=CCC(CC1)C(=C)C"},
+    {"compound_name": "Citral", "smiles": "CC(=C)C=CC=CC=O"},
+    {"compound_name": "Ascorbic Acid", "smiles": "C(C(C1C(C(C(=O)O1)O)O)O)O"},
+    {"compound_name": "Eriocitrin", "smiles": "C1=CC(=C(C=C1C2=CC(=O)C3=C(C=C(C=C3O2)O)O)O)O[C@@H]4[C@H]([C@@H]([C@H](O4)CO)O)O[C@@H]5[C@H]([C@@H]([C@H](O5)CO)O)O"},
+    {"compound_name": "Hesperidin", "smiles": "C1=CC(=C(C=C1C2=CC(=O)C3=C(C=C(C=C3O2)O)O)O)O[C@@H]4[C@H]([C@@H]([C@H](O4)CO)O)O[C@@H]5[C@H]([C@@H]([C@H](O5)CO)O)O"},
+    {"compound_name": "Naringenin", "smiles": "C1=CC(=CC=C1C2=CC(=O)C3=C(C=CC(=C3O2)O)O)O"}
+  ],
+  "Curry": [
+    {"compound_name": "Mahanimbine", "smiles": "CC1=CC2=C(C=C1)NC3=C2C=CC(=C3)CC(=O)C4=CC=CC=C4"},
+    {"compound_name": "Girinimbine", "smiles": "CC1=CC2=C(C=C1)NC3=C2C=CC(=C3)C(=O)C4=CC=CC=C4"},
+    {"compound_name": "Carbazole Alkaloid-CU", "smiles": "C1=CC2=C(C=C1)C3=CC=CC=C3N2"},
+    {"compound_name": "Murrayacin", "smiles": "COC1=CC=CC=C1C(=O)CC2=CC3=C(C=C2)NC4=CC=CC=C34"},
+    {"compound_name": "Koenimbine", "smiles": "CC1=CC2=C(C=C1)NC3=C2C=CC(=C3)C(=O)C4=CC=CC=C4"},
+    {"compound_name": "Murrayanine", "smiles": "CC1=CC2=C(C=C1)NC3=C2C=CC(=C3)C(=O)C4=CC=CC=C4O"}
+  ]
+}

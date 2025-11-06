@@ -1,0 +1,8 @@
+Aspirin	CC(=O)OC1=CC=CC=C1C(=O)O
+Paracetamol	CC(=O)NC1=CC=C(C=C1)O
+Ibuprofen	CC(C)CC1=CC=C(C=C1)C(C)C(=O)O
+Doxycycline	CC1=C(C(=O)C2=C(C1=O)C(=C(C=C2O)O)C(=O)N)O
+Erythromycin	CC(C)C1CCC2(C(C1)CC(O2)(C)C)OC3C(C(C(C(O3)CO)O)O)O
+Ciprofloxacin	CC1=C2C(=CN=C1)N(C(=O)C2=O)C3=CC=CC=C3F
+Metformin	N=C(N)N=C(N)N
+Prednisolone	CC12CCC3C(C1CCC2=O)CCC4=CC(=O)CC(=C4C3)O

@@ -1,0 +1,15 @@
+aspirin	Cyclooxygenase-1 (COX-1), Cyclooxygenase-2 (COX-2)
+ibuprofen	Cyclooxygenase-2 (COX-2), Prostaglandin synthesis pathway
+paracetamol	Central nervous system (CNS), Cyclooxygenase enzymes (weak)
+quinine	Hemozoin synthesis inhibition in Plasmodium species
+morphine	μ-opioid receptors in the brain and spinal cord
+metformin	AMPK (AMP-activated protein kinase), hepatic gluconeogenesis
+penicillin	Penicillin-binding proteins (PBPs) in bacterial cell wall synthesis
+amoxicillin	Penicillin-binding proteins (PBPs)
+chlorpromazine	D2 dopamine receptors, serotonin receptors, histamine receptors
+digoxin	Na⁺/K⁺-ATPase pump in cardiac cells
+warfarin	Vitamin K epoxide reductase complex (VKORC1)
+cisplatin	DNA (forms crosslinks and inhibits replication in cancer cells)
+dexamethasone	Glucocorticoid receptor (GR)
+omeprazole	H⁺/K⁺-ATPase enzyme in gastric parietal cells
+lidocaine	Voltage-gated sodium channels (Na⁺ channels) in neurons

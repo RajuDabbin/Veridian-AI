@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Plant Identifier 🌿</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 2em;
+        }
+        
+        h1 {
+            color: #2e7d32;
+        }
+        
+        #result {
+            margin-top: 2em;
+            white-space: pre-wrap;
+            background: #f0f0f0;
+            padding: 1em;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>🌿 Plant Identifier</h1>
+    <form id="uploadForm">
+        <label>Select Plant Image: <input type="file" name="image" required /></label>
+        <button type="submit">Predict</button>
+    </form>
+
+    <div id="result"></div>
+
+    <script>
+        const form = document.getElementById('uploadForm');
+        const resultDiv = document.getElementById('result');
+
+        form.addEventListener('submit', async(e) => {
+            e.preventDefault();
+            resultDiv.textContent = "⏳ Predicting...";
+
+            const formData = new FormData();
+            formData.append('image', form.image.files[0]);
+
+            try {
+                const response = await fetch('http://localhost:8000/api/predict/', {
+                    method: 'POST',
+                    body: formData
+                });
+
+                const data = await response.json();
+
+                if (data.error) {
+                    resultDiv.textContent = "❌ Error: " + data.error;
+                } else {
+                    let output = `✅ Plant: ${data.predicted_species}\n\n`;
+
+                    data.compounds.forEach((c, index) => {
+                        output += `🧪 Compound ${index + 1}: ${c.name}\n`;
+                        output += `   SMILES: ${c.smiles}\n`;
+                        if (c.therapeutic_uses.length) {
+                            output += `   🩺 Therapeutic Uses:\n`;
+                            c.therapeutic_uses.forEach(use => output += `     • ${use}\n`);
+                        } else {
+                            output += `   ❌ No therapeutic uses found.\n`;
+                        }
+                        output += `\n`;
+                    });
+
+                    resultDiv.textContent = output;
+                }
+            } catch (err) {
+                resultDiv.textContent = "❌ Failed to predict: " + err.message;
+            }
+        });
+    </script>
+</body>
+
+</html>

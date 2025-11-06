@@ -1,0 +1,291 @@
+Betaine	Hepatoprotective  
+Betaine	Anti-inflammatory  
+Betaine	Cytoprotective  
+
+Kaempferol	Antioxidant  
+Kaempferol	Anti-inflammatory  
+Kaempferol	Anticancer  
+Kaempferol	Cardioprotective  
+
+Alkaloid-BS1	Antimicrobial  
+Alkaloid-BS1	Analgesic  
+
+Ascorbic Acid  Skin health enhancer  
+Ascorbic Acid	Antioxidant  
+Ascorbic Acid	Immune booster  
+Ascorbic Acid	Antiscorbutic  
+  
+Betacyanin	Antioxidant  
+Betacyanin	Anti-inflammatory  
+Betacyanin	Anticancer  
+Betacyanin	Hepatoprotective  
+
+Lupeol	Anti-inflammatory  
+Lupeol	Anticancer  
+Lupeol	Antimicrobial  
+Lupeol	Antioxidant  
+Lupeol	Wound healing  
+Lupeol	Arthritis relief
+Lupeol	Antiprotozoal 
+
+Spinacetin	Antioxidant  
+Spinacetin	Anticancer  
+Spinacetin	Anti-inflammatory  
+
+Menthol	Analgesic  
+Menthol	Antipruritic  
+Menthol	Decongestant  
+
+Menthone	Antibacterial  
+Menthone	Anti-inflammatory  
+Menthone	Aromatherapeutic  
+
+Rosmarinic Acid	Antioxidant  
+Rosmarinic Acid	Anti-inflammatory  
+Rosmarinic Acid	Neuroprotective  
+Rosmarinic Acid	Antiviral  
+Rosmarinic Acid	Antiallergic  
+
+Pulegone	Antimicrobial  
+Pulegone	Antispasmodic  
+Pulegone	Insecticidal  
+
+Limonene	Antioxidant  
+Limonene	Anti-inflammatory  
+Limonene	Anticancer  
+Limonene    Anxiolytic  
+
+Carvone	Antifungal  
+Carvone	Antispasmodic  
+Carvone	Appetite stimulant  
+
+Linalool	Anxiolytic  
+Linalool	Anti-inflammatory  
+Linalool	Sedative  
+Linalool	Antimicrobial 
+Linalool	Anticonvulsant  
+Linalool	Insect repellent   
+
+Apigenin	Antioxidant  
+Apigenin	Anti-inflammatory  
+Apigenin	Anticancer  
+Apigenin	Anxiolytic  
+Apigenin	Estrogenic modulator
+
+Eugenol	Analgesic  
+Eugenol	Antibacterial  
+Eugenol	Anti-inflammatory  
+Eugenol	Antiseptic
+Eugenol	Anesthetic  
+  
+Rutin	Antioxidant  
+Rutin	Vasoprotective  
+Rutin	Anti-inflammatory  
+Rutin	Antihypertensive  
+
+Amaricine	Antimicrobial  
+Amaricine	Anti-inflammatory  
+
+SimAmaranthin-A	Antioxidant  
+SimAmaranthin-A	Anticancer  
+
+Quercetin	Antioxidant  
+Quercetin	Anti-inflammatory  
+Quercetin	Antiviral  
+Quercetin	Anticancer  
+
+Isoxanthohumol	Antioxidant  
+Isoxanthohumol	Anticancer  
+Isoxanthohumol	Estrogenic  
+
+Spinacetin	Antioxidant  
+Spinacetin	Anticancer  
+Spinacetin	Anti-inflammatory  
+
+Caffeic Acid	Antioxidant  
+Caffeic Acid	Anti-inflammatory  
+Caffeic Acid	Anticancer  
+Caffeic Acid	Antiviral  
+
+Ferulic Acid	Antioxidant  
+Ferulic Acid	Anti-inflammatory  
+Ferulic Acid	Neuroprotective  
+Ferulic Acid	Anticancer  
+
+Kaempferitrin	Antidiabetic  
+Kaempferitrin	Hepatoprotective  
+
+Moringine	Bronchodilator  
+Moringine	Anti-asthmatic  
+
+Niaziminin	Antihypertensive  
+Niaziminin	Antitumor  
+
+Chlorogenic Acid	Antidiabetic  
+Chlorogenic Acid	Neuroprotective  
+
+Vanillin	Antimutagenic  
+Vanillin	Anxiolytic  
+
+Gallic Acid	Antiviral  
+Gallic Acid	Hepatoprotective  
+
+Jasmonic Acid	Wound healing  
+Jasmonic Acid	Plant defense modulator  
+
+Benzyl Acetate	Antiseptic  
+Benzyl Acetate	Fragrance additive  
+
+SimJasmone-A	Plant signaling compound  
+SimJasmone-A	Antimicrobial  
+
+Geraniol	Antifungal  
+Geraniol	Neuroprotective  
+
+Methyl Jasmonate	Antileukemic  
+Methyl Jasmonate	Plant stress response agent  
+
+Indole	Antioxidant  
+Indole	Neurotransmitter precursor  
+
+Farnesol	Antitumor  
+Farnesol	Quorum sensing inhibitor  
+
+Nerolidol	Antimalarial  
+Nerolidol	Sedative  
+
+Ellagic Acid	Antimutagenic  
+Ellagic Acid	Antiviral  
+
+Punicalagin Cardioprotective  
+Punicalagin	Antidiabetic  
+
+Urolithin A	Anti-aging  
+Urolithin A	Mitochondrial enhancer  
+
+Punicic Acid	Anti-obesity  
+Punicic Acid	Antiatherogenic  
+
+Delphinidin	Vasorelaxant  
+Delphinidin	Antiangiogenic  
+
+Cyanidin	Antidiabetic  
+Cyanidin	Cognitive enhancer  
+
+Pelargonidin	Antinociceptive  
+Pelargonidin	Skin protective  
+
+Catechin	Neuroprotective  
+Catechin	Antiallergic  
+
+Lycopene	Photoprotective  
+Lycopene	Antiatherosclerotic  
+
+Tannic Acid	Antidiarrheal  
+Tannic Acid	Astringent  
+
+SimGuavin	Antifungal  
+SimGuavin	Antioxidant  
+
+Myricetin	Antidiabetic  
+Myricetin	Neuroprotective  
+
+Oleandrin	Cardiotonic  
+Oleandrin	Antitumor  
+
+Neriifolin	Cardiotonic  
+Neriifolin	Antiarrhythmic  
+
+Digitoxigenin	Heart failure treatment  
+Digitoxigenin	Positive inotropic agent  
+
+SimOleacin	Cytotoxic  
+SimOleacin	Potential anticancer  
+
+Ficusin	Photochemotherapeutic  
+Ficusin	Pigmentation-inducing  
+
+Bergapten	Photosensitizer  
+Bergapten	Antipsoriatic  
+
+Psoralen	Antiviral (Hepatitis C-specific)  
+Psoralen	PUVA therapy agent  
+
+Furocoumarin-P	Skin depigmenting agent  
+Furocoumarin-P	Antimicrobial      
+ 
+SimKarandic Acid	Antiplasmodial  
+
+Carissol	Hepatoprotective  
+Oleanolic Acid	Antiviral (Hepatitis B)  
+
+Betulinic Acid	Anti-HIV  
+Carissone	Antifertility    
+
+Ursolic Acid	Antilipidemic  
+Ursolic Acid	Antifibrotic    
+
+Luteolin	Anti-photoaging  
+Luteolin	Neuroinflammatory inhibitor  
+
+Cirsimaritin	Antidiuretic  
+Cirsimaritin	Antitumor  
+
+Azadirachtin	Insecticidal  
+Azadirachtin	Antifeedant  
+
+Nimbin	Antimalarial  
+Nimbin	Antiviral (Herpes)  
+
+Salannin	Insect growth regulator  
+Salannin	Antibacterial  
+
+Gedunin	Heat shock protein inhibitor  
+Gedunin	Antiproliferative  
+
+Nimbidin	Antiulcer  
+Nimbidin	Anti-inflammatory  
+
+Azadirone	Antifungal  
+Azadirone	Immunostimulatory  
+
+Mahmoodin	Cytotoxic agent  
+Mahmoodin	Topoisomerase inhibitor  
+
+Margolone	Antioxidant  
+Margolone	Antitumor  
+
+Margolonone	Cancer chemopreventive  
+Margolonone	ROS modulator  
+
+Isomeldenin	Neuroprotective  
+Isomeldenin	Antidepressant  
+
+Catechin	Cardioprotective  
+Catechin	Antidiabetic  
+
+Citral	Antimicrobial
+Citral	Antioxidant
+Eriocitrin	Antioxidant
+Hesperidin	Anti-inflammatory
+Hesperidin	Cardioprotective
+Naringenin	Antioxidant
+Naringenin	Anti-inflammatory
+
+Mahanimbine      Anticancer  
+Mahanimbine      Antimicrobial  
+
+Girinimbine     Anti-inflammatory  
+Girinimbine     Cytotoxic  
+
+Carbazole Alkaloid-CU   Antioxidant  
+Carbazole Alkaloid-CU   Neuroprotective  
+
+Murrayacin      Antimicrobial  
+Murrayacin      Antiviral  
+
+Koenimbine     Anticancer  
+Koenimbine     Antibacterial  
+
+Murrayanine     Anti-inflammatory  
+Murrayanine     Antioxidant  
